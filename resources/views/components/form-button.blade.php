@@ -1,0 +1,1 @@
+<button type="submit" {{ $attributes->merge(['class'=>'rounded-md bg-gray-900 text-gray-200 px-3 py-2 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500']) }}>{{ $slot }}</button> 
